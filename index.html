@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Finder App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🍽️ Recipe Finder App</h1>
+
+  <!-- Search -->
+  <input type="text" id="searchInput" placeholder="Search recipes...">
+
+  <!-- Filters -->
+  <div id="filters">
+    <button class="filter-btn" data-category="All">All</button>
+    <button class="filter-btn" data-category="Breakfast">Breakfast</button>
+    <button class="filter-btn" data-category="Dessert">Dessert</button>
+    <button class="filter-btn" data-category="Vegan">Vegan</button>
+  </div>
+
+  <!-- Recipes -->
+  <h2>📋 Recipes</h2>
+  <div id="recipeContainer" class="card-container"></div>
+
+  <!-- Add Recipe -->
+  <h2>➕ Add Your Own Recipe</h2>
+  <form id="recipeForm">
+    <input type="text" id="userName" placeholder="Recipe Name" required>
+    <input type="text" id="userCategory" placeholder="Category (e.g. Breakfast, Vegan)" required>
+    <textarea id="userIngredients" placeholder="Ingredients (comma separated)" required></textarea>
+    <input type="text" id="userImage" placeholder="Image URL" required>
+    <button type="submit">Add Recipe</button>
+  </form>
+
+  <!-- User Recipes -->
+  <h2>👨‍🍳 User Recipes</h2>
+  <div id="userRecipeContainer" class="card-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
